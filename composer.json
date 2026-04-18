@@ -74,7 +74,7 @@
         "ocramius/proxy-manager": "2.2.3",
         "mpdf/mpdf": "7.1.9",
         "php-http/curl-client": "1.7.1",
-        "guzzlehttp/psr7": "1.4.2",
+        "guzzlehttp/psr7": "1.9.1",
         "php-http/message": "1.6.0",
         "psr/link": "1.0.0",
         "fig/link-util": "1.0.0",
